@@ -1,5 +1,6 @@
 # USB-C Visible Light 3d Scanner
 
+Electronics:
 
 ### Onboard:
 
@@ -11,11 +12,16 @@
   
   Trigger Buffer
   
-  Backlight
-  
   Projector power switch
   
-  4 buttons and status LED
+  2 buttons and status LED
+
+  USB-C Port
+  2x20 RPI header
+
+  projector connector
+
+  Camera trigger headers
 
 ### Off the PCB
   
@@ -29,11 +35,13 @@
   
   64 GB A2 microSD
   
-  Waveshare 2.8inch HDMI IPS LCD
+  Waveshare 2.8-inch HDMI IPS LCD Touchscreen
   
   DLPDLCR2000EVM (Projector)
 
+  20W USB-C PD Powerbank 9V output
 
+  Micro-HDMI to HDMI adapter
 
 
 
