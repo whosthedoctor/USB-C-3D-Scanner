@@ -44,6 +44,9 @@ Electronics:
   Micro-HDMI to HDMI adapter
 
 
+Checklist:
+ - Design PCB
+ - CAD
 
 
   
