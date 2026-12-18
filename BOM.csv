@@ -1,0 +1,21 @@
+Item,Part,Qty,Unit USD,Total USD,Store,Link,Notes
+Carrier PCB + assembly,"Scanner v1 carrier, 4-layer 64x74mm, 5 PCBs / 2 assembled (Economic, top)",1,75.31,75.31,JLCPCB,https://jlcpcb.com,Cart Scanner-v1-gerbers_Y24: $68.11 merch + $13.20 shipping - $6 coupon; IMU U4 not placed (budget); see JLCPCB/ folder
+Projector,TI DLPDLCR2000EVM DLP pico projector,1,127.60,127.60,DigiKey,https://www.digikey.com/en/products/detail/tx-instruments/DLPDLCR2000EVM/7598640,
+Cameras,"Arducam B0165 OV9281 1MP mono global shutter, M12, FSIN header",2,44.20,88.40,Arducam / RobotShop,https://www.robotshop.com/products/arducam-ov9281-1mp-mono-global-shutter-noir-mono-mipi-camera-raspberry-pi,includes 22-pin camera cable
+Lenses,Commonlands CIL039-F2.8-M12A650 3.9mm M12 low-distortion,2,39.00,78.00,Commonlands,https://commonlands.com/products/4mm-m12-lens-cil039?page=3,
+Display,Waveshare 3.5inch HDMI LCD (E) 640x480 IPS touch,1,60.99,60.99,Newegg,https://www.newegg.com/p/3D0-006J-006M9,"touch via USB-C, cable included"
+Display cable,Raspberry Pi micro-HDMI to HDMI cable (SC0531),1,6.00,6.00,DigiKey,https://www.digikey.com/en/products/detail/raspberry-pi/SC0531/12339167,
+GPIO riser,Adafruit 4079 2x20 socket riser,1,1.95,1.95,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4079/9857019,Pi to carrier
+Carrier header J2,Adafruit 1992 tall 2x20 female header,1,2.95,2.95,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/1992/6827092,
+Carrier headers J3/J7,Adafruit 706 2x23 female header set,1,4.95,4.95,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/706/5629413,projector sockets
+Buttons SW1/SW2,C&K PTS645VL31-2 LFS right-angle tactile,2,0.42,0.84,DigiKey,https://www.digikey.com/en/products/detail/c-k/PTS645VL31-2-LFS/1146747,
+Standoffs Pi-carrier,Wurth 970250154 M2.5 F-F 25mm brass,4,0.86,3.44,DigiKey,https://www.digikey.com/en/products/filter/board-spacers-standoffs/582?s=N4IgTCBcDa4BwHYCcIC6BfIA,search PN 970250154
+Standoffs carrier-projector,Wurth 970080155 M2.5 F-F 8mm,4,0.97,3.88,DigiKey,https://www.digikey.com/en/products/detail/wurth-electronics-inc/970080155/9488691,
+microSD,SanDisk Extreme 64GB A2,1,18.00,18.00,Amazon,https://www.amazon.com/s?k=SanDisk+Extreme+64GB+microSD+A2,estimate
+Power bank,Anker PowerCore III Sense 10K 20W PD (9V/2.22A),1,26.00,26.00,Amazon,https://www.amazon.com/s?k=Anker+PowerCore+III+Sense+10K+20W,estimate
+Filament,Bambu Lab PETG Basic 1kg,1,18.00,18.00,Amazon,https://us.store.bambulab.com/products/petg-basic,~190 g needed; estimate
+Raspberry Pi 5 4GB,Raspberry Pi 5 4GB,1,0,0,Owned,https://www.raspberrypi.com/products/raspberry-pi-5/,already owned
+Active Cooler,Raspberry Pi 5 Active Cooler,1,0,0,Owned,https://www.raspberrypi.com/products/active-cooler/,already owned
+Silicone,Neutral-cure silicone,1,0,0,Owned,https://labproinc.com/products/dow-dowsil-737-neutral-cure-sealants-silicone-clear-90-ml-tube-737-neut-cure-slt-clr-90ml,already owned
+"Screws/nuts, headers, wire, zip ties","M2.5 screws + nuts, 2.54mm male headers, wire, zip ties",1,0,0,Owned,,already owned
+TOTAL,,,,516.31,,,excludes shipping/tax on off-board orders
