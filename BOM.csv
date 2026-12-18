@@ -10,7 +10,7 @@ Carrier header J2,Adafruit 1992 tall 2x20 female header,1,2.95,2.95,DigiKey,http
 Carrier headers J3/J7,Adafruit 706 2x23 female header set,1,4.95,4.95,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/706/5629413,projector sockets
 Buttons SW1/SW2,C&K PTS645VL31-2 LFS right-angle tactile,2,0.42,0.84,DigiKey,https://www.digikey.com/en/products/detail/c-k/PTS645VL31-2-LFS/1146747,
 Standoffs Pi-carrier,Wurth 970250154 M2.5 F-F 25mm brass,4,0.86,3.44,DigiKey,https://www.digikey.com/en/products/filter/board-spacers-standoffs/582?s=N4IgTCBcDa4BwHYCcIC6BfIA,search PN 970250154
-Standoffs carrier-projector,Wurth 970080155 M2.5 F-F 8mm,4,0.97,3.88,DigiKey,https://www.digikey.com/en/products/detail/wurth-electronics-inc/970080155/9488691,
+Standoffs carrier-projector,Wurth 970080155 M2.5 F-F 8mm,4,0.97,3.88,DigiKey,https://www.digikey.com/en/products/detail/wurth-electronics-inc/970080155/9488691,add M2.5 washer for ~8.5mm (washers from owned kit)
 microSD,SanDisk Extreme 64GB A2,1,18.00,18.00,Amazon,https://www.amazon.com/s?k=SanDisk+Extreme+64GB+microSD+A2,estimate
 Power bank,Anker PowerCore III Sense 10K 20W PD (9V/2.22A),1,26.00,26.00,Amazon,https://www.amazon.com/s?k=Anker+PowerCore+III+Sense+10K+20W,estimate
 Filament,Bambu Lab PETG Basic 1kg,1,18.00,18.00,Amazon,https://us.store.bambulab.com/products/petg-basic,~190 g needed; estimate
@@ -18,4 +18,5 @@ Raspberry Pi 5 4GB,Raspberry Pi 5 4GB,1,0,0,Owned,https://www.raspberrypi.com/pr
 Active Cooler,Raspberry Pi 5 Active Cooler,1,0,0,Owned,https://www.raspberrypi.com/products/active-cooler/,already owned
 Silicone,Neutral-cure silicone,1,0,0,Owned,https://labproinc.com/products/dow-dowsil-737-neutral-cure-sealants-silicone-clear-90-ml-tube-737-neut-cure-slt-clr-90ml,already owned
 "Screws/nuts, headers, wire, zip ties","M2.5 screws + nuts, 2.54mm male headers, wire, zip ties",1,0,0,Owned,,already owned
+Calibration target,Printed ChArUco board on flat foam board/acrylic,1,0,0,Printed/owned,https://calib.io/pages/camera-calibration-pattern-generator,print free; must be dead flat
 TOTAL,,,,516.31,,,excludes shipping/tax on off-board orders
