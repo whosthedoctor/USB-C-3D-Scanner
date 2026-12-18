@@ -8,7 +8,7 @@ Electronics:
 
   Buck converter 9V -> 5.1V at 5A
 
-  ICM42688-P soldered on
+  ICM-42688-P IMU (U4) - not populated, removed for budget reasons
   
   Trigger Buffer
   
