@@ -2981,7 +2981,7 @@
 				)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "1k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "aec55a21-a91f-4369-81e8-609eef9c244f")
@@ -7853,7 +7853,7 @@
 				)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "1k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "1347cdeb-d905-4848-82c9-9b5b6ab4fa05")
@@ -8011,7 +8011,7 @@
 				)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "1.2k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "4c679f80-3de3-43a9-a41b-1048d44aef5b")
@@ -8066,7 +8066,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -10586,7 +10586,7 @@
 				)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "1.2k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "e6b25852-89a7-47ab-8be4-d9801e1db792")
@@ -10641,7 +10641,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -13604,7 +13604,7 @@
 				)
 			)
 		)
-		(property "Value" "GREEN"
+		(property "Value" "RED"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "97979108-b88d-4c12-ad64-764f2b34d907")
@@ -14147,7 +14147,7 @@
 				(pins "12" "14" "13" "1" "8" "6" "7" "5" "2" "3" "10" "11" "4" "9")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.6 1.35)
