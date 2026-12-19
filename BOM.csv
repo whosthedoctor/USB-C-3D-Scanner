@@ -1,7 +1,7 @@
 Item,Part,Qty,Unit USD,Total USD,Store,Link,Notes
-Carrier PCB + assembly,"Scanner v1 carrier, 4-layer 64x74mm, 5 PCBs / 2 assembled (Economic, top)",1,75.31,75.31,JLCPCB,https://jlcpcb.com,Cart Scanner-v1-gerbers_Y24: $68.11 merch + $13.20 shipping - $6 coupon; IMU U4 not placed (budget); see JLCPCB/ folder
+Carrier PCB + assembly,"Scanner v1 carrier, 4-layer 64x74mm, 5 PCBs / 2 assembled (Economic, top)",1,75.33,75.33,JLCPCB,https://jlcpcb.com,Cart Scanner-v1-gerbers_Y25: $68.13 merch + $13.20 shipping - $6 coupon; IMU U4 not placed (budget); R13/R14 1k + R16/R17 1.2k trigger divider for 1.8V camera XVS; see JLCPCB/ folder
 Projector,TI DLPDLCR2000EVM DLP pico projector,1,127.60,127.60,DigiKey,https://www.digikey.com/en/products/detail/tx-instruments/DLPDLCR2000EVM/7598640,
-Cameras,"Arducam B0165 OV9281 1MP mono global shutter, M12",2,41.99,83.98,Arducam,https://www.arducam.com/ov9281-mipi-1mp-monochrome-global-shutter-camera-module-m12-mount-lens-raspberry-pi.html,SKU B0165; includes 22-pin camera cable; alt UCTronics same price
+Cameras,"Arducam B0165 OV9281 1MP mono global shutter, M12",2,41.99,83.98,Arducam,https://www.arducam.com/ov9281-mipi-1mp-monochrome-global-shutter-camera-module-m12-mount-lens-raspberry-pi.html,SKU B0165; includes 22-pin camera cable; trigger pin XVS needs 1.8V (carrier divider fitted); verify 7-hole order on arrival; alt UCTronics same price
 Lenses,Commonlands CIL039-F2.8-M12A650 3.9mm M12 low-distortion,2,39.00,78.00,Commonlands,https://commonlands.com/products/4mm-m12-lens-cil039?page=3,
 Display,"Waveshare 3.5inch HDMI LCD (E) 640x480 IPS touch, SKU 21915",1,43.99,43.99,Waveshare,https://www.waveshare.com/3.5inch-hdmi-lcd-e.htm,"touch via USB-C, cable included"
 Display cable,Raspberry Pi micro-HDMI to HDMI cable (SC0531),1,6.00,6.00,DigiKey,https://www.digikey.com/en/products/detail/raspberry-pi/SC0531/12339167,
@@ -19,4 +19,4 @@ Active Cooler,Raspberry Pi 5 Active Cooler,1,0,0,Owned,https://www.raspberrypi.c
 Silicone,Neutral-cure silicone,1,0,0,Owned,https://labproinc.com/products/dow-dowsil-737-neutral-cure-sealants-silicone-clear-90-ml-tube-737-neut-cure-slt-clr-90ml,already owned
 "Screws/nuts, headers, wire, zip ties","M2.5 screws + nuts, 2.54mm male headers, wire, zip ties",1,0,0,Owned,,already owned
 Calibration target,Printed ChArUco board on flat foam board/acrylic,1,0,0,Printed/owned,https://calib.io/pages/camera-calibration-pattern-generator,print free; must be dead flat
-TOTAL,,,,492.87,,,excludes shipping/tax on off-board orders
+TOTAL,,,,492.89,,,excludes shipping/tax on off-board orders
