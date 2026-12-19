@@ -12,7 +12,7 @@ https://cad.onshape.com/documents/d5670cdd6fbdf790a007c3ee/w/471b9de7eb722335152
 
 # External Wiring
 
-Raspberry Pi 5 will directly plug into the custom board to transfer signals between them easily, as will the projector. The two cameras connect to the RPi ports, as does the display. 
+Raspberry Pi 5 will directly plug into the custom board to transfer signals between them easily, as will the projector. The two cameras connect to the RPi ports. 
 
 The cameras have pins that are wired directly to pin headers on the custom board (shield).
 
