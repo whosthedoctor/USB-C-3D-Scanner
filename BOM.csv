@@ -2,7 +2,7 @@ Item,Part,Qty,Unit USD,Total USD,Store,Link,Notes
 Carrier PCB + assembly,"Scanner v1 carrier, 4-layer 64x74mm, 5 PCBs / 2 assembled (Economic, top)",1,75.33,75.33,JLCPCB,https://github.com/whosthedoctor/USB-C-3D-Scanner/tree/main/JLCPCB,Cart Scanner-v1-gerbers_Y25: $68.13 merch + $13.20 shipping - $6 coupon; IMU U4 not placed (budget); R13/R14 1k + R16/R17 1.2k trigger divider for 1.8V camera XVS; see JLCPCB/ folder; order at jlcpcb.com with gerbers/BOM/CPL in that folder
 Projector,TI DLPDLCR2000EVM DLP pico projector,1,127.60,127.60,DigiKey,https://www.digikey.com/en/products/detail/tx-instruments/DLPDLCR2000EVM/7598640,
 Cameras,"Arducam B0165 OV9281 1MP mono global shutter, M12",2,41.99,83.98,Arducam,https://www.arducam.com/ov9281-mipi-1mp-monochrome-global-shutter-camera-module-m12-mount-lens-raspberry-pi.html,SKU B0165; includes 22-pin camera cable; trigger pin XVS needs 1.8V (carrier divider fitted); verify 7-hole order on arrival; alt UCTronics same price
-Lenses,Commonlands CIL039-F2.8-M12A650 3.9mm M12 low-distortion,2,39.00,78.00,Commonlands,https://commonlands.com/products/4mm-m12-lens-cil039?page=3,
+Lenses,ArduCam LN015 3.2mm M12 low-distortion (M40320M06S),2,11.99,23.98,Arducam,https://www.arducam.com/m40320m06s-2.html,"1/4in, HFOV 63deg, <1% distortion, 650nm IR filter; same Arducam cart as cameras, no extra shipping"
 GPIO riser,Adafruit 4079 2x20 socket riser,1,1.95,1.95,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4079/9857019,Pi to carrier
 Carrier header J2,Adafruit 1992 tall 2x20 female header,1,2.95,2.95,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/1992/6827092,
 Carrier headers J3/J7,Adafruit 706 2x23 female header set,1,4.95,4.95,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/706/5629413,projector sockets
@@ -19,7 +19,6 @@ Silicone,Neutral-cure silicone,1,0,0,Owned,https://labproinc.com/products/dow-do
 Calibration target,Printed ChArUco board on flat foam board/acrylic,1,0,0,Printed/owned,https://calib.io/pages/camera-calibration-pattern-generator,print free; must be dead flat
 Shipping/fees,DigiKey: USPS Ground Advantage + est. tariffs,1,12.49,12.49,DigiKey,https://www.digikey.com/en/help-support/delivery-information/delivery-time-and-cost,"$4.99 shipping + $7.50 est. tariff, to 63026"
 Shipping,"Arducam Standard (2-4 weeks, duties unpaid)",1,10.00,10.00,Arducam,https://www.arducam.com/blog/shipping-tracking/,cart estimate to 63026
-Fees,Commonlands 10% tariff offset (USPS shipping free),1,7.80,7.80,Commonlands,https://commonlands.com/products/4mm-m12-lens-cil039,cart to 63026
 Shipping,Bambu Lab standard (<$59 order),1,6.99,6.99,Bambu Lab,https://us.store.bambulab.com/policies/shipping-policy,3-6 business days
 Shipping,INIU + Best Buy,1,0.00,0.00,INIU/Best Buy,https://iniushop.com/cart,free shipping shown in both carts
-TOTAL,,,,595.18,,,includes shipping/fees to 63026 (JLC shipping in carrier row); excludes sales tax
+TOTAL,,,,533.36,,,includes shipping/fees to 63026 (JLC shipping in carrier row); excludes sales tax
