@@ -10,6 +10,15 @@ Its main computer is going to be an actively cooled Raspberry Pi 5 with 4 GB of 
 
 https://cad.onshape.com/documents/d5670cdd6fbdf790a007c3ee/w/471b9de7eb722335152a7088/e/30c5bbdad87f076af552ec50
 
+### CAD:
+
+<img width="785" height="682" alt="Screenshot 2026-12-19 at 3 27 07 PM" src="https://github.com/user-attachments/assets/34e69a93-a6f8-446d-9cee-38e681b29fb1" />
+
+<img width="841" height="687" alt="Screenshot 2026-12-19 at 3 27 31 PM" src="https://github.com/user-attachments/assets/b2d40278-a504-4948-9ec9-36a9136bcc15" />
+
+<img width="732" height="599" alt="Screenshot 2026-12-19 at 3 27 20 PM" src="https://github.com/user-attachments/assets/4a6fca99-1863-4795-983c-ef3b6e10f7be" />
+
+
 # External Wiring
 
 Raspberry Pi 5 will plug directly into the custom board to transfer signals between them easily, as will the projector. The two cameras connect to the RPi ports. 
