@@ -12,7 +12,7 @@ Standoffs carrier-projector,Wurth 970080155 M2.5 F-F 8mm,4,0.97,3.88,DigiKey,htt
 microSD,SanDisk Extreme 64GB A2 U3,1,20.00,20.00,Best Buy,https://www.bestbuy.com/product/sandisk-extreme-64gb-uhs-i-u3-microsdxc-memory-card-with-sd-adapter/JXJ62C6YPS,free shipping
 Power bank,"INIU B61 10000mAh, USB-C PD 9V/2.22A",1,22.99,22.99,INIU,https://iniushop.com/products/iniu-flash-pd-22-5w-10000mah-portable-charger,SKU D01-B61-BK-US; sale price
 Filament,Bambu Lab PETG Basic 1kg with spool,1,16.99,16.99,Bambu Lab,https://us.store.bambulab.com/products/petg-basic?id=738167451007287302,~190 g needed
-Raspberry Pi 5 4GB,Raspberry Pi 5 4GB,1,110.00,110.00,DigiKey,https://www.digikey.com/en/products/detail/raspberry-pi/SC1431/21658261,"2648-SC1431-ND (SC1111 alias); backordered, stock expected Dec 22, 2026"
+Raspberry Pi 5 2GB,Raspberry Pi 5 2GB (board only),1,77.50,77.50,CanaKit,https://www.canakit.com/raspberry-pi-5-2gb.html,SKU PI5-2GB; in stock Dec 19 2026; 2GB enough for capture/decode + merging parts under ~150 mm
 Active Cooler,Raspberry Pi 5 Active Cooler,1,5.00,5.00,DigiKey,https://www.digikey.com/en/products/detail/raspberry-pi/SC1148/21658255,2648-SC1148-ND
 Silicone,Neutral-cure silicone,1,0,0,Owned,https://labproinc.com/products/dow-dowsil-737-neutral-cure-sealants-silicone-clear-90-ml-tube-737-neut-cure-slt-clr-90ml,already owned
 "Screws/nuts, headers, wire, zip ties","M2.5 screws + nuts, 2.54mm male headers, wire, zip ties",1,0,0,Owned,,already owned
@@ -21,4 +21,5 @@ Shipping/fees,DigiKey: USPS Ground Advantage + est. tariffs,1,12.49,12.49,DigiKe
 Shipping,"Arducam Standard (2-4 weeks, duties unpaid)",1,10.00,10.00,Arducam,https://www.arducam.com/blog/shipping-tracking/,cart estimate to 63026
 Shipping,Bambu Lab standard (<$59 order),1,6.99,6.99,Bambu Lab,https://us.store.bambulab.com/policies/shipping-policy,3-6 business days
 Shipping,INIU + Best Buy,1,0.00,0.00,INIU/Best Buy,https://iniushop.com/cart,free shipping shown in both carts
-TOTAL,,,,533.36,,,includes shipping/fees to 63026 (JLC shipping in carrier row); excludes sales tax
+Shipping,CanaKit shipping (estimate),1,10.00,10.00,CanaKit,https://www.canakit.com/Pages/FAQs.aspx,ESTIMATE: CanaKit shows shipping only at guest checkout after address entry; replace with real figure
+TOTAL,,,,510.86,,,includes shipping/fees to 63026 (JLC shipping in carrier row); excludes sales tax
