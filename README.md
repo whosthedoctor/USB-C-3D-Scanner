@@ -25,6 +25,8 @@ Raspberry Pi 5 will plug directly into the custom board to transfer signals betw
 
 The cameras have pins that are wired directly to pin headers on the custom board (shield).
 
+<img width="900" alt="External wiring diagram" src="Images/Wiring_Diagram.png" />
+
 
 # Images
 
@@ -59,3 +61,34 @@ The build will take a long time due to shipping from China.
 Variables in Onshape depend on the projector's pattern, which is TBD.
 
 SW1 and SW2 are hand-soldered, as well as the rest of the pin headers.
+
+# Bill of Materials
+
+Full BOM with notes: [BOM.csv](BOM.csv)
+
+| Item | Part | Qty | Unit | Total | Store |
+|---|---|---:|---:|---:|---|
+| Carrier PCB + assembly | Scanner v1 carrier, 4-layer 64x74mm, 5 PCBs / 2 assembled (Economic, top) | 1 | $75.33 | $75.33 | [JLCPCB](https://github.com/whosthedoctor/USB-C-3D-Scanner/tree/main/JLCPCB) |
+| Projector | TI DLPDLCR2000EVM DLP pico projector | 1 | $127.60 | $127.60 | [DigiKey](https://www.digikey.com/en/products/detail/tx-instruments/DLPDLCR2000EVM/7598640) |
+| Cameras | Arducam B0165 OV9281 1MP mono global shutter, M12 | 2 | $41.99 | $83.98 | [Arducam](https://www.arducam.com/ov9281-mipi-1mp-monochrome-global-shutter-camera-module-m12-mount-lens-raspberry-pi.html) |
+| Lenses | ArduCam LN015 3.2mm M12 low-distortion (M40320M06S) | 2 | $11.99 | $23.98 | [Arducam](https://www.arducam.com/m40320m06s-2.html) |
+| GPIO riser | Adafruit 4079 2x20 socket riser | 1 | $1.95 | $1.95 | [DigiKey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4079/9857019) |
+| Carrier header J2 | Adafruit 1992 tall 2x20 female header | 1 | $2.95 | $2.95 | [DigiKey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1992/6827092) |
+| Carrier headers J3/J7 | Adafruit 706 2x23 female header set | 1 | $4.95 | $4.95 | [DigiKey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/706/5629413) |
+| Buttons SW1/SW2 | C&K PTS645VL31-2 LFS right-angle tactile | 2 | $0.42 | $0.84 | [DigiKey](https://www.digikey.com/en/products/detail/c-k/PTS645VL31-2-LFS/1146747) |
+| Standoffs Pi-carrier | Wurth 970250154 M2.5 F-F 25mm brass | 4 | $0.86 | $3.44 | [DigiKey](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970250154/9488583) |
+| Standoffs carrier-projector | Wurth 970080155 M2.5 F-F 8mm | 4 | $0.97 | $3.88 | [DigiKey](https://www.digikey.com/en/products/detail/wurth-electronics-inc/970080155/9488691) |
+| microSD | SanDisk Extreme 64GB A2 U3 | 1 | $20.00 | $20.00 | [Best Buy](https://www.bestbuy.com/product/sandisk-extreme-64gb-uhs-i-u3-microsdxc-memory-card-with-sd-adapter/JXJ62C6YPS) |
+| Power bank | INIU B61 10000mAh, USB-C PD 9V/2.22A | 1 | $22.99 | $22.99 | [INIU](https://iniushop.com/products/iniu-flash-pd-22-5w-10000mah-portable-charger) |
+| Filament | Bambu Lab PETG Basic 1kg with spool | 1 | $16.99 | $16.99 | [Bambu Lab](https://us.store.bambulab.com/products/petg-basic?id=738167451007287302) |
+| Raspberry Pi 5 2GB | Raspberry Pi 5 2GB (board only) | 1 | $77.50 | $77.50 | [CanaKit](https://www.canakit.com/raspberry-pi-5-2gb.html) |
+| Active Cooler | Raspberry Pi 5 Active Cooler | 1 | $5.00 | $5.00 | [DigiKey](https://www.digikey.com/en/products/detail/raspberry-pi/SC1148/21658255) |
+| Silicone | Neutral-cure silicone | 1 | $0.00 | $0.00 | [Owned](https://labproinc.com/products/dow-dowsil-737-neutral-cure-sealants-silicone-clear-90-ml-tube-737-neut-cure-slt-clr-90ml) |
+| Screws/nuts, headers, wire, zip ties | M2.5 screws + nuts, 2.54mm male headers, wire, zip ties | 1 | $0.00 | $0.00 | Owned |
+| Calibration target | Printed ChArUco board on flat foam board/acrylic | 1 | $0.00 | $0.00 | [Printed/owned](https://calib.io/pages/camera-calibration-pattern-generator) |
+| Shipping/fees | DigiKey: USPS Ground Advantage + est. tariffs | 1 | $12.49 | $12.49 | [DigiKey](https://www.digikey.com/en/help-support/delivery-information/delivery-time-and-cost) |
+| Shipping | Arducam Standard (2-4 weeks, duties unpaid) | 1 | $10.00 | $10.00 | [Arducam](https://www.arducam.com/blog/shipping-tracking/) |
+| Shipping | Bambu Lab standard (<$59 order) | 1 | $6.99 | $6.99 | [Bambu Lab](https://us.store.bambulab.com/policies/shipping-policy) |
+| Shipping | INIU + Best Buy | 1 | $0.00 | $0.00 | [INIU/Best Buy](https://iniushop.com/cart) |
+| Shipping | CanaKit shipping (estimate) | 1 | $10.00 | $10.00 | [CanaKit](https://www.canakit.com/Pages/FAQs.aspx) |
+| **TOTAL** |  | | | **$510.86** | |
