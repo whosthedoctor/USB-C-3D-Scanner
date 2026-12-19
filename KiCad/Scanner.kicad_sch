@@ -10260,7 +10260,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "1k"
 			(at 147.32 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11225,7 +11225,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx31-2LFS"
 			(at 261.62 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13811,7 +13811,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e295dd3-4a4c-4982-8cb9-75fd9e39f69b")
 		(property "Reference" "R16"
@@ -13825,7 +13825,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "1.2k"
 			(at 146.05 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14158,7 +14158,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx31-2LFS"
 			(at 231.14 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -15755,7 +15755,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "Inductor_SMD:L_Vishay_IHLP-2020"
 			(at 111.76 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -16795,7 +16795,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "8740d7ad-a6c4-446e-ad93-f11e48c5d44c")
 		(property "Reference" "U4"
@@ -17651,7 +17651,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a999e24b-5768-4e99-ba3a-f1d8f47f3a54")
 		(property "Reference" "R17"
@@ -17665,7 +17665,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "1.2k"
 			(at 176.53 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17833,7 +17833,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal"
 			(at 175.26 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -18904,7 +18904,7 @@
 				)
 			)
 		)
-		(property "Value" "GREEN"
+		(property "Value" "RED"
 			(at 200.3425 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19402,7 +19402,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal"
 			(at 129.54 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -20486,7 +20486,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "1k"
 			(at 177.8 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20576,7 +20576,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal"
 			(at 158.75 34.29 0)
 			(hide yes)
 			(show_name no)
