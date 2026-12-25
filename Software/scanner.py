@@ -79,6 +79,7 @@ def match_row(cL,cR,r):
         out.append((X,Y,Z))
     return out
 def preview(P, name):
+    
     u = np.round((P[:, 0] + 50) * 1067 / P[:, 2] + 640).astype(int)
     v = np.round(P[:, 1] * 1067 / P[:, 2] + 400).astype(int)
     img = np.zeros((800, 1280), np.uint8)
