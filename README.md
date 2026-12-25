@@ -4,7 +4,7 @@ I find myself in need of 3d scanners for a lot of the CAD and simulation I do, s
 
 This 3d Scanner works with a projector from TI that projects randomized blue dots onto a surface, which are then picked up by the cameras, and the lenses convert that light into concentrated points for high-quality scans.
 
-Its main computer is going to be an actively cooled Raspberry Pi 5 with 4 GB of RAM.
+Its main computer is going to be an actively cooled Raspberry Pi 5 with 2 GB of RAM.
 
 ## Onshape Link
 
