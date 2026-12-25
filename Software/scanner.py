@@ -103,7 +103,6 @@ def do_scan():
     stack_L = np.array(lefts)
     stack_R = np.array(rights)
 
-    cv2.destroyAllWindows()
     t1=time.time()
     if FAKE:
         print('LED OFF')
