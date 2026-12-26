@@ -94,8 +94,8 @@ Full BOM with notes: [BOM.csv](BOM.csv)
 | Silicone | Neutral-cure silicone | 1 | $0.00 | $0.00 | [Owned](https://labproinc.com/products/dow-dowsil-737-neutral-cure-sealants-silicone-clear-90-ml-tube-737-neut-cure-slt-clr-90ml) |
 | Screws/nuts, headers, wire, zip ties | M2.5 screws + nuts, 2.54mm male headers, wire, zip ties | 1 | $0.00 | $0.00 | Owned |
 | Calibration target | Printed ChArUco board on flat foam board/acrylic | 1 | $0.00 | $0.00 | [Printed/owned](https://calib.io/pages/camera-calibration-pattern-generator) |
-| Shipping/fees | DigiKey: USPS Ground Advantage + est. tariffs | 1 | $12.49 | $12.49 | [DigiKey](https://www.digikey.com/en/help-support/delivery-information/delivery-time-and-cost) |
+| Shipping/fees | DigiKey: USPS Ground Advantage + est. tariffs | 1 | $7.06 | $7.06 | [DigiKey](https://www.digikey.com/en/help-support/delivery-information/delivery-time-and-cost) |
 | Shipping | Arducam Standard (2-4 weeks, duties unpaid) | 1 | $10.00 | $10.00 | [Arducam](https://www.arducam.com/blog/shipping-tracking/) |
 | Shipping | PiShop USPS Priority Mail | 1 | $12.43 | $12.43 | [PiShop](https://www.pishop.us/cart.php) |
 | Shipping | Walmart (order under $35) | 1 | $6.99 | $6.99 | [Walmart](https://www.walmart.com/) |
-| **TOTAL** |  | | | **$440.17** | |
+| **TOTAL** |  | | | **$434.74** | |
