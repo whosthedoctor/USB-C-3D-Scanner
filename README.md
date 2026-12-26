@@ -78,7 +78,7 @@ Full BOM with notes: [BOM.csv](BOM.csv)
 
 | Item | Part | Qty | Unit | Total | Store |
 |---|---|---:|---:|---:|---|
-| Carrier PCB + assembly | Scanner v1 carrier, 4-layer 64x74mm, 5 PCBs / 2 assembled (Economic, top) | 1 | $75.33 | $75.33 | [JLCPCB](https://github.com/whosthedoctor/USB-C-3D-Scanner/tree/main/JLCPCB) |
+| Carrier PCB + assembly | Scanner v1 carrier, 4-layer 64x74mm, 5 PCBs / 2 assembled (Economic, top) | 1 | $80.92 | $80.92 | [JLCPCB](https://github.com/whosthedoctor/USB-C-3D-Scanner/tree/main/JLCPCB) |
 | Projector | TI DLPDLCR2000EVM DLP pico projector | 1 | $127.60 | $127.60 | [DigiKey](https://www.digikey.com/en/products/detail/tx-instruments/DLPDLCR2000EVM/7598640) |
 | Cameras | Arducam B0165 OV9281 1MP mono global shutter, M12, with stock lens | 2 | $41.99 | $83.98 | [Arducam](https://www.arducam.com/ov9281-mipi-1mp-monochrome-global-shutter-camera-module-m12-mount-lens-raspberry-pi.html) |
 | GPIO riser | Adafruit 4079 2x20 socket riser | 1 | $1.95 | $1.95 | [DigiKey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4079/9857019) |
@@ -98,4 +98,4 @@ Full BOM with notes: [BOM.csv](BOM.csv)
 | Shipping | Arducam Standard (2-4 weeks, duties unpaid) | 1 | $10.00 | $10.00 | [Arducam](https://www.arducam.com/blog/shipping-tracking/) |
 | Shipping | PiShop USPS Priority Mail | 1 | $12.43 | $12.43 | [PiShop](https://www.pishop.us/cart.php) |
 | Shipping | Walmart (order under $35) | 1 | $6.99 | $6.99 | [Walmart](https://www.walmart.com/) |
-| **TOTAL** |  | | | **$434.58** | |
+| **TOTAL** |  | | | **$440.17** | |
