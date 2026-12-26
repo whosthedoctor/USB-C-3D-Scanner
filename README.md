@@ -2,9 +2,9 @@
 
 I find myself in need of 3d scanners for a lot of the CAD and simulation I do, so I really need a 3d scanner.
 
-This 3d Scanner works with a projector from TI that projects randomized blue dots onto a surface, which are then picked up by the cameras, and the lenses convert that light into concentrated points for high-quality scans.
+This 3d Scanner works with a projector from TI that projects stripes onto a surface, which are then picked up by the cameras, and the lenses convert that light into concentrated points for high-quality scans.
 
-Its main computer is going to be an actively cooled Raspberry Pi 5 with 2 GB of RAM.
+Its main computer is going to be an actively cooled Raspberry Pi 5 with 1 GB of RAM.
 
 ## Onshape Link
 
@@ -52,7 +52,7 @@ The cameras have pins that are wired directly to pin headers on the custom board
 
 # Reviewer Notes
 
-The Full BOM is >$500; I will be paying the rest myself, plus tax. I already own silicone, screws, headers, and wire.
+The Full BOM is $434.58; I will be paying the rest myself, plus tax. I already own silicone, screws, headers, and wire.
 
 The IMU was removed for budget reasons (I don't have so much money)
 
@@ -61,6 +61,16 @@ The build will take a long time due to shipping from China.
 Variables in Onshape depend on the projector's pattern, which is TBD.
 
 SW1 and SW2 are hand-soldered, as well as the rest of the pin headers.
+
+The Camera and Projector dimensions are not verified, and the tilt depends on the projector. Onshape is parametric and will be checked in Onshape.
+
+The projector is only 20-30 lumens, so it will not be able to be used outside.
+
+The project is expensive as the projector makes stripe scanning possible, and other cheaper OV9281s don't have a trigger pin.
+
+The Software contains pattern generation and simulates a fake camera and scanner. FAKE = True runs on a laptop with simulated images; False runs on the actual scanner.
+
+Results from the simulation lead to a 0.074 mm sphere error, about 0.2mm at 5-20 mm/s hand drift, 0.36 s capture, stitching between scans, and a live preview on any device over Wi-Fi.
 
 # Bill of Materials
 
