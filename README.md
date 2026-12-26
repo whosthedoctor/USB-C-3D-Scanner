@@ -66,7 +66,7 @@ The Camera and Projector dimensions are not verified, and the tilt depends on th
 
 The projector is only 20-30 lumens, so it will not be able to be used outside.
 
-The project is expensive as the projector makes stripe scanning possible, and other cheaper OV9281s don't have a trigger pin. Global shutter so handheld scans is needed.
+The project is expensive as the projector makes stripe scanning possible, and other cheaper OV9281s don't have a trigger pin. Global shutter so handheld scans don't smear.
 
 The Software contains pattern generation and simulates a fake camera and scanner. FAKE = True runs on a laptop with simulated images; False runs on the actual scanner.
 
