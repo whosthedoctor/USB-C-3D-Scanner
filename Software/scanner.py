@@ -85,33 +85,38 @@ def read_sw2():
             keys.put('r')
 
 names = []
-for b in range(9, -1, -1):
-    names.append(f'patterns/pattern_{b}.png')
-    names.append(f'patterns/pattern_{b}_inv.png')
-names.append('patterns/white.png')
-names.append('patterns/black.png')
-for n in range(4):
+for b in range(6, -1, -1):
+    names.append(f'patterns/gray_{b}.png')
+for n in [0, 1, 2, 0]:
     names.append(f'patterns/sine_{n}.png')
 
 
 def show_pattern(i):
     img = cv2.imread(names[i], cv2.IMREAD_GRAYSCALE)
     cv2.imshow('projector', img)
-    cv2.waitKey(200)
+    cv2.waitKey(1 if FAKE else 33)
 
+
+def modulation(stack):
+    I = stack[7:10].astype(float)
+    return np.sqrt(3 * (I[1] - I[2])**2 + (2 * I[0] - I[1] - I[2])**2) / 3
 
 def lit_mask(stack):
-    white = stack[20].astype(int)
-    black = stack[21].astype(int)
-    return (white - black) > 50
+    return modulation(stack) > 25
+
+def moved(stack):
+    mod = modulation(stack)
+    diff = np.abs(stack[10].astype(float) - stack[7].astype(float))
+    return diff > 0.3 * np.maximum(mod, 1)
 
 
 def gray_code(stack):
-    s = stack.astype(int)
+    s = stack.astype(float)
+    dc = s[7:10].mean(axis=0)
     code = np.zeros((800, 1280), int)
-    for k in range(10):
-        bit = s[2 * k] > s[2 * k + 1]
-        code = code + bit * 2 ** (9 - k)
+    for k in range(7):
+        bit = s[k] > dc
+        code = code + bit * 2 ** (6 - k)
     return code
 
 
@@ -121,6 +126,7 @@ def to_column(code, mask):
     while s.any():
         col = col ^ s
         s = s // 2
+    col = col * 8 + 4
     col = np.where(mask, col, -1)
     return col
 
@@ -144,8 +150,8 @@ def match_row(cL, cR, r):
     return out
 
 def phase(stack):
-    I = stack[22:26].astype(float)
-    ph = np.arctan2(I[1] - I[3], I[0] - I[2])
+    I = stack[7:10].astype(float)
+    ph = np.arctan2(np.sqrt(3) * (I[1] - I[2]), 2 * I[0] - I[1] - I[2])
     return ph % (2 * np.pi)
 def fine_column(col, ph):
     f = (col // 16) * 16 + ph / (2 * np.pi) * 16
@@ -181,7 +187,8 @@ def calib_shot(n):
         left = cv2.imread(f'calib/L_{n:02d}.png', cv2.IMREAD_GRAYSCALE)
         right = cv2.imread(f'calib/R_{n:02d}.png', cv2.IMREAD_GRAYSCALE)
     else:
-        show_pattern(20)
+        cv2.imshow('projector', cv2.imread('patterns/white.png', cv2.IMREAD_GRAYSCALE))
+        cv2.waitKey(50)
         camL.capture_array('main')
         camR.capture_array('main')
         left = camL.capture_array('main')[:800]
@@ -235,7 +242,7 @@ def do_scan():
         led_mode('scan')
     lefts = []
     rights = []
-    for i in range(26):
+    for i in range(11):
         show_pattern(i)
         L, R = take_photos(i)
         lefts.append(L)
@@ -260,6 +267,13 @@ def do_scan():
     if PHASE:
         fL = fine_column(cL, phase(stack_L))
         fR = fine_column(cR, phase(stack_R))
+        bad = (moved(stack_L) & mL).sum() / mL.sum()
+        print('moved', round(bad * 100, 1), '%')
+        if bad > 0.15:
+            print('too much motion, hold still')
+            return None
+        fL = np.where(moved(stack_L), np.nan, fL)
+        fR = np.where(moved(stack_R), np.nan, fR)
         pts = []
         for r in range(800):
             pts.append(match_row_fine(fL, fR, r))
@@ -347,6 +361,9 @@ while True:
         led_mode('fail')
         continue
     P = do_scan()
+    if P is None:
+        led_mode('fail')
+        continue
     if model is None:
         model = merge(P, P[:0])
         msg = 'first scan'
