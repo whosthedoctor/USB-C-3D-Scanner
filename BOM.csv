@@ -1,5 +1,5 @@
 Item,Part,Qty,Unit USD,Total USD,Store,Link,Notes
-Carrier PCB + assembly,"Scanner v1 carrier, 4-layer 64x74mm, 5 PCBs / 2 assembled (Economic, top)",1,75.33,75.33,JLCPCB,https://github.com/whosthedoctor/USB-C-3D-Scanner/tree/main/JLCPCB,Cart Scanner-v1-gerbers_Y25: $68.13 merch + $13.20 shipping - $6 coupon (coupon expires Dec 31 2026); IMU U4 not placed (budget); R13/R14 1k + R16/R17 1.2k trigger divider for 1.8V camera XVS; see JLCPCB/ folder
+Carrier PCB + assembly,"Scanner v1 carrier, 4-layer 64x74mm, 5 PCBs / 2 assembled (Economic, top)",1,80.92,80.92,JLCPCB,https://github.com/whosthedoctor/USB-C-3D-Scanner/tree/main/JLCPCB,Cart Scanner-v1-gerbers_Y25: $68.13 merch + $12.79 shipping (Dec 25 2026 cart; no coupon); IMU U4 not placed (budget); R13/R14 1k + R16/R17 1.2k trigger divider for 1.8V camera XVS; see JLCPCB/ folder
 Projector,TI DLPDLCR2000EVM DLP pico projector,1,127.60,127.60,DigiKey,https://www.digikey.com/en/products/detail/tx-instruments/DLPDLCR2000EVM/7598640,
 Cameras,"Arducam B0165 OV9281 1MP mono global shutter, M12, with stock lens",2,41.99,83.98,Arducam,https://www.arducam.com/ov9281-mipi-1mp-monochrome-global-shutter-camera-module-m12-mount-lens-raspberry-pi.html,"SKU B0165; stock lens M27280M07S 2.8mm F1.6, 70deg H FOV, no IR filter (used as-is, separate lenses dropped for budget); includes 150mm 22-pin + 15-to-22 cables; XVS needs 1.8V (carrier divider fitted)"
 GPIO riser,Adafruit 4079 2x20 socket riser,1,1.95,1.95,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4079/9857019,Pi to carrier
@@ -19,4 +19,4 @@ Shipping/fees,DigiKey: USPS Ground Advantage + est. tariffs,1,12.49,12.49,DigiKe
 Shipping,"Arducam Standard (2-4 weeks, duties unpaid)",1,10.00,10.00,Arducam,https://www.arducam.com/blog/shipping-tracking/,cart estimate to 63026
 Shipping,PiShop USPS Priority Mail,1,12.43,12.43,PiShop,https://www.pishop.us/cart.php,"guest cart estimate to 63026, Dec 25 2026"
 Shipping,Walmart (order under $35),1,6.99,6.99,Walmart,https://www.walmart.com/,ESTIMATE: no free shipping under $35
-TOTAL,,,,434.58,,,includes shipping/fees to 63026 (JLC shipping in carrier row); excludes sales tax
+TOTAL,,,,440.17,,,includes shipping/fees to 63026 (JLC shipping in carrier row); excludes sales tax
