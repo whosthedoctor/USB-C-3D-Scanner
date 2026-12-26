@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanner</title>
+<style>
+body { font-family: sans-serif; margin: 0; }
+#bar { padding: 10px; }
+#view { width: 100vw; height: 75vh; display: block; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./three.module.js" } }
+</script>
+</head>
+<body>
+<div id="bar">
+<b>3D Scanner</b>
+<p id="status">waiting for first scan</p>
+<a href="model.ply" download>Download model.ply</a>
+<button id="scan">Scan</button>
+<button id="reset">Reset</button>
+</div>
+<canvas id="view"></canvas>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from './OrbitControls.js';
+import { PLYLoader } from './PLYLoader.js';
+
+const canvas = document.getElementById('view');
+const renderer = new THREE.WebGLRenderer({ canvas: canvas });
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x202020);
+const camera = new THREE.PerspectiveCamera(50, 1, 1, 5000);
+camera.up.set(0, -1, 0);
+const controls = new OrbitControls(camera, canvas);
+let cloud = null;
+let last = '';
+
+function resize() {
+  renderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
+  camera.aspect = canvas.clientWidth / canvas.clientHeight;
+  camera.updateProjectionMatrix();
+}
+
+function show(geo) {
+  if (cloud) { scene.remove(cloud); cloud.geometry.dispose(); }
+  const z = geo.attributes.position.array;
+  const colors = new Float32Array(z.length);
+  geo.computeBoundingBox();
+  const zmin = geo.boundingBox.min.z, zmax = geo.boundingBox.max.z;
+  for (let i = 0; i < z.length; i += 3) {
+    const t = (z[i + 2] - zmin) / (zmax - zmin);
+    colors[i] = 1 - t; colors[i + 1] = 0.3; colors[i + 2] = t;
+  }
+  geo.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+  cloud = new THREE.Points(geo, new THREE.PointsMaterial({ size: 0.8, vertexColors: true }));
+  scene.add(cloud);
+  if (last === '' || !controls.userMoved) {
+    geo.computeBoundingSphere();
+    const c = geo.boundingSphere.center, r = geo.boundingSphere.radius;
+    controls.target.copy(c);
+    camera.position.set(c.x, c.y, c.z - 2.5 * r);
+    controls.update();
+  }
+}
+
+const loader = new PLYLoader();
+function load(tag) {
+  loader.load('model.ply?v=' + tag, show);
+}
+
+async function update() {
+  try {
+    const r = await fetch('status.json', { cache: 'no-store' });
+    const s = await r.json();
+    document.getElementById('status').textContent =
+      s.time + ': ' + s.msg + ', scan ' + s.scan + ' pts, model ' + s.model + ' pts';
+    if (s.time !== last) {
+      if (s.model === 0) { if (cloud) { scene.remove(cloud); cloud = null; } }
+      else load(s.time);
+      last = s.time;
+    }
+  } catch (e) {}
+}
+
+async function send(what) {
+  document.getElementById('status').textContent = what + '...';
+  await fetch(what, { method: 'POST' });
+}
+document.getElementById('scan').addEventListener('click', () => send('scan'));
+document.getElementById('reset').addEventListener('click', () => send('reset'));
+
+controls.addEventListener('start', () => { controls.userMoved = true; });
+window.addEventListener('resize', resize);
+resize();
+update();
+setInterval(update, 2000);
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>
