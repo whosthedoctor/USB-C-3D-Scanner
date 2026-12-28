@@ -79,7 +79,7 @@ Full BOM with notes: [BOM.csv](BOM.csv)
 | Item | Part | Qty | Unit | Total | Store |
 |---|---|---:|---:|---:|---|
 | Carrier PCB + assembly | Scanner v1 carrier, 4-layer 64x74mm, 5 PCBs / 2 assembled (Economic, top) | 1 | $80.92 | $80.92 | [JLCPCB](https://github.com/whosthedoctor/USB-C-3D-Scanner/tree/main/JLCPCB) |
-| Projector | TI DLPDLCR2000EVM DLP pico projector | 1 | $127.60 | $127.60 | [DigiKey](https://www.digikey.com/en/products/detail/tx-instruments/DLPDLCR2000EVM/7598640) |
+| Projector | TI DLPDLCR2000EVM DLP pico projector | 1 | $99.00 | $99.00 | [TI.com](https://www.ti.com/product/DLPDLCR2000EVM/part-details/DLPDLCR2000EVM) |
 | Cameras | Arducam B0165 OV9281 1MP mono global shutter, M12, with stock lens | 2 | $41.99 | $83.98 | [Arducam](https://www.arducam.com/ov9281-mipi-1mp-monochrome-global-shutter-camera-module-m12-mount-lens-raspberry-pi.html) |
 | GPIO riser | Adafruit 4079 2x20 socket riser | 1 | $1.95 | $1.95 | [DigiKey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4079/9857019) |
 | Carrier header J2 | Adafruit 1992 tall 2x20 female header | 1 | $2.95 | $2.95 | [DigiKey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1992/6827092) |
@@ -95,7 +95,8 @@ Full BOM with notes: [BOM.csv](BOM.csv)
 | Screws/nuts, headers, wire, zip ties | M2.5 screws + nuts, 2.54mm male headers, wire, zip ties | 1 | $0.00 | $0.00 | Owned |
 | Calibration target | Printed ChArUco board on flat foam board/acrylic | 1 | $0.00 | $0.00 | [Printed/owned](https://calib.io/pages/camera-calibration-pattern-generator) |
 | Shipping/fees | DigiKey: USPS Ground Advantage + est. tariffs | 1 | $7.06 | $7.06 | [DigiKey](https://www.digikey.com/en/help-support/delivery-information/delivery-time-and-cost) |
+| Shipping | TI.com 2-day (DHL/FedEx), estimate | 1 | $12.00 | $12.00 | [TI.com](https://www.ti.com/en-us/support/shipping-payment-tax-information) |
 | Shipping | Arducam Standard (2-4 weeks, duties unpaid) | 1 | $10.00 | $10.00 | [Arducam](https://www.arducam.com/blog/shipping-tracking/) |
 | Shipping | PiShop USPS Priority Mail | 1 | $12.43 | $12.43 | [PiShop](https://www.pishop.us/cart.php) |
 | Shipping | Walmart (order under $35) | 1 | $6.99 | $6.99 | [Walmart](https://www.walmart.com/) |
-| **TOTAL** |  | | | **$434.74** | |
+| **TOTAL** |  | | | **$418.14** | |
