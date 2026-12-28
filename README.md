@@ -52,7 +52,7 @@ The cameras have pins that are wired directly to pin headers on the custom board
 
 # Reviewer Notes
 
-The Full BOM is $434.58; I will be paying the rest myself, plus tax. I already own silicone, screws, headers, and wire.
+The Full BOM is $418.14; I will be paying the rest myself, plus tax. I already own silicone, screws, headers, and wire.
 
 The IMU was removed for budget reasons (I don't have so much money)
 
